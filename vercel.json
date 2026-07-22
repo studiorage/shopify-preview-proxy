@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/schaefer/:path*",
+      "destination": "/api/proxy?store=schaefer&path=/:path*"
+    },
+    {
+      "source": "/harding/:path*",
+      "destination": "/api/proxy?store=harding&path=/:path*"
+    },
+    {
+      "source": "/whitestar/:path*",
+      "destination": "/api/proxy?store=whitestar&path=/:path*"
+    }
+  ]
+}
